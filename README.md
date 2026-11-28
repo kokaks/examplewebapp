@@ -1,5 +1,7 @@
 # Examplewebapp
 
+example web app is a demo example web application/website which is used to demonstrate f33dback, which is a backend dev console solution allowing for automated customer feedback-based bug review and fixes. Link to f33dback: https://f33dback.lovable.app/console
+
 Build "parkaway", a mobile-first web app (React + Tailwind) that helps drivers in central Yerevan (Kentron) find parking. No backend: use local mock data and localStorage. It should feel like a real, simple app.
 
 DATA: a mock list of 12 parking spots in Kentron (name, type: Lot / Paid street / Free street, lat/lng, price per hour in AMD or "Free", chance of finding parking 0-100, distance in meters from a destination, walking minutes), and 10 destinations (Republic Square, Cascade, Opera House, Vernissage, Northern Avenue, Blue Mosque, Matenadaran, Tumanyan St, Saryan St, Yerevan Mall). Each destination has its own nearby spots.
